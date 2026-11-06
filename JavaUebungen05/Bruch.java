@@ -23,4 +23,5 @@ public class Bruch {
     void gekuerztausgeben() {
         kuerzen();
         ausgeben();
+    }
 }
