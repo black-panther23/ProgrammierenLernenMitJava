@@ -7,7 +7,8 @@ public class Bruchtest1 {
         b.zaehler = 3;
         b.nenner = 12;
         b.ausgeben();
-        System.out.print("\nUnd nach dem Kürzen: ");
+        b.erweitern(4);
+        System.out.print("\n Und nach dem Kürzen: ");
         b.gekuerztausgeben();
     }
 }
