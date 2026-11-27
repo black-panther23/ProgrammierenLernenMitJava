@@ -23,4 +23,9 @@ public class Bruch {
     void gekuerztausgeben() {
         kuerzen();
         ausgeben();
+
+    void erweitern ( int a) {
+        zaehler *= a;
+        nenner *= a;
+    }
 }
